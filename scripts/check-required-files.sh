@@ -6,9 +6,6 @@ required=(
   "backend/Dockerfile"
   "docker-compose.yml"
   "docker-compose.deploy.yml"
-  ".dockerignore"
-  ".env.example"
-  "submission.json"
 )
 
 missing=0

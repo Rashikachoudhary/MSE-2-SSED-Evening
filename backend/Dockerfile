@@ -22,7 +22,7 @@ COPY db ./db
 EXPOSE 3000
 
 # Run as non-root user
-USER node
+USER 1000
 
 # Start backend
 CMD ["npm", "start"]
